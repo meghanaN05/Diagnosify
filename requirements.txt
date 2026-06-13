@@ -1,0 +1,7 @@
+streamlit
+openai
+tensorflow
+scikit-learn
+pandas
+numpy
+pillow
